@@ -155,7 +155,7 @@ Partial Class Dashboard
         ' PictureBox1
         ' 
         PictureBox1.Image = CType(resources.GetObject("PictureBox1.Image"), Image)
-        PictureBox1.Location = New Point(491, 52)
+        PictureBox1.Location = New Point(491, 62)
         PictureBox1.Name = "PictureBox1"
         PictureBox1.Size = New Size(96, 52)
         PictureBox1.SizeMode = PictureBoxSizeMode.Zoom
@@ -349,11 +349,11 @@ Partial Class Dashboard
         Label2.AutoSize = True
         Label2.Font = New Font("Tahoma", 16.2F, FontStyle.Bold)
         Label2.ForeColor = Color.White
-        Label2.Location = New Point(482, 129)
+        Label2.Location = New Point(428, 129)
         Label2.Name = "Label2"
-        Label2.Size = New Size(120, 34)
+        Label2.Size = New Size(218, 34)
         Label2.TabIndex = 31
-        Label2.Text = "Biểu đồ"
+        Label2.Text = "Tổng thống kê"
         ' 
         ' Dashboard
         ' 

@@ -80,8 +80,6 @@ Public Class Login
         eyeBtn.Height = tb.Height
         eyeBtn.Width = tb.Height
     End Sub
-
-    '==== Vẽ icon mắt (trong suốt) bằng GDI+, có/không gạch chéo ====
     Private Function MakeEyeIcon(sz As Size, Optional slash As Boolean = False) As Bitmap
         Dim w As Integer = Math.Max(18, sz.Width)
         Dim h As Integer = Math.Max(18, sz.Height)
@@ -96,19 +94,16 @@ Public Class Login
             Dim eyeY As Integer = (h - eyeH) \ 2
             Dim rect As New Rectangle(margin, eyeY, eyeW, eyeH)
 
-            ' viền mắt
             Using p As New Pen(Color.White, 2)
                 g.DrawEllipse(p, rect)
             End Using
 
-            ' con ngươi
             Dim pupilR As Integer = CInt(Math.Min(eyeW, eyeH) * 0.28)
             Dim pupilRect As New Rectangle((w - pupilR) \ 2, (h - pupilR) \ 2, pupilR, pupilR)
             Using b As New SolidBrush(Color.White)
                 g.FillEllipse(b, pupilRect)
             End Using
 
-            ' gạch chéo (trạng thái ẩn)
             If slash Then
                 Using p2 As New Pen(Color.White, 2)
                     g.DrawLine(p2, margin, h - margin, w - margin, margin)
